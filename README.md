@@ -15,6 +15,8 @@ QB-artilce.csv: User article action in QB.
 
 **Dataset link**: https://static.qblv.qq.com/qblv/h5/algo-frontend/tenrec_dataset.html
 
+**Alternative download link**: https://drive.google.com/file/d/1gQfktHOprWxodB8-MbM8JZpptX_1Ym-u/view?usp=sharing
+
 **Leaderboard link:** https://tenrec0.github.io/
 
 Please check your web setting if you cannot access the official download link. (It should be fine since we have tested many VPN settings.) 
